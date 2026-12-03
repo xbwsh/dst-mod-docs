@@ -139,18 +139,23 @@ updateActiveSection();
 
 const skins = {
   default: {
-    name: '默认衣装',
-    image: 'assets/default.png',
-    description: '深色衣装与长发，保留标志性的发卡、袖饰和高跟鞋。'
+    name: '对空六课-新1',
+    image: 'assets/wardrobe-none.png',
+    description: '默认深色制服，采用新版狐耳、头脸、长发和表情。'
+  },
+  legacy: {
+    name: '对空六课-旧1',
+    image: 'assets/wardrobe-legacy.png',
+    description: '旧版深色制服，使用原有的头脸和长发造型。'
   },
   alt: {
     name: '银庭花信',
-    image: 'assets/alt.png',
+    image: 'assets/wardrobe-alt.png',
     description: '花饰、辫子与后丝带，搭配银庭衣装、米白短袜与高跟鞋饰。'
   },
   dawn: {
     name: '晓',
-    image: 'assets/dawn.png',
+    image: 'assets/wardrobe-dawn.png',
     description: '浅色衣装、白裤袜与小白鞋，渔夫帽和围巾需作为独立装备穿戴。'
   }
 };
@@ -162,7 +167,7 @@ document.querySelectorAll('[data-skin]').forEach(button => button.addEventListen
     item.tabIndex = item === button ? 0 : -1;
   });
   $('#skin-art').src = skin.image;
-  $('#skin-art').alt = `${skin.name}衣柜简笔画`;
+  $('#skin-art').alt = `${skin.name}衣柜图标`;
   $('#skin-name').textContent = skin.name;
   $('#skin-desc').textContent = skin.description;
 }));
