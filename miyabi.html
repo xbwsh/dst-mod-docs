@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="星见雅角色的启用、技能、装备和配置说明。">
 <title>星见雅 · 饥荒模组文档</title>
-<link rel="stylesheet" href="style.css?v=docs-1">
+<link rel="stylesheet" href="style.css?v=20261205">
 </head>
 <body>
 <script>try{document.body.classList.toggle('dark',localStorage.getItem('miyabi-theme')==='dark')}catch{}</script>
@@ -30,13 +30,15 @@
 <a href="#overview" data-tag="character">星见雅 </a>
 <a href="#quickstart" data-tag="character">启用步骤</a>
 <a href="#combat" data-tag="combat">战斗天赋</a>
+<a href="#skilltree" data-tag="character">技能树</a>
+<a href="#skill-spells" data-tag="combat">技能树术法</a>
 <a href="#wuwei" data-tag="equipment">妖刀 · 无尾</a>
 <a href="#pack" data-tag="equipment">霰落星殿</a>
 <a href="#hairclip" data-tag="equipment">星见雅的发卡</a>
-<a href="#dawn-hat" data-tag="equipment">晓·渔夫帽</a>
 <a href="#dawn-scarf" data-tag="equipment">晓·围巾</a>
 <a href="#dawn-bag" data-tag="equipment">晓·挎包</a>
 <a href="#companion" data-tag="character">小无尾</a>
+<a href="#honeydew" data-tag="character">种植与制书</a>
 <a href="#wardrobe" data-tag="character">衣装与灵魂</a>
 <a href="#guide" data-tag="character">配置与版本</a>
 </nav>
@@ -67,7 +69,7 @@
 <div class="hero-copy">
 <h1>星见雅</h1>
 <p class="lead">近战冰冻角色，出生携带妖刀与 8 格背包；使用时需要启用绝区零模组。</p>
-<p class="hero-identity"><span><img src="assets/attribute-frost.png" alt="" width="24" height="24">烈霜</span><span><img src="assets/specialty-anomaly.png" alt="" width="24" height="24">异常</span><span><img src="assets/faction-section6.png" alt="" width="24" height="24">对空六课</span></p>
+<p class="hero-identity"><span><img src="assets/attribute-frost.png?v=20261205" alt="" width="24" height="24">烈霜</span><span><img src="assets/specialty-anomaly.png" alt="" width="24" height="24">异常</span><span><img src="assets/faction-section6.png" alt="" width="24" height="24">对空六课</span></p>
 </div>
 </section>
 <section class="stats" aria-labelledby="stats-title">
@@ -89,15 +91,14 @@
 <div class="quickstart-heading">
 <h2 id="quickstart-title">开始使用</h2>
 </div>
-<p class="quickstart-requirement">服务端和所有客户端需同时启用<b>星见雅角色模组</b>与前置的<a class="text-link" href="zzz.html"><b>绝区零模组 0.5.90 或更新的兼容版本</b></a>。</p>
-<a class="text-link quickstart-more" href="#guide">查看配置、实现状态与版本说明 →</a>
+<p class="quickstart-requirement">服务端和所有客户端需同时启用<b>星见雅角色模组</b>与前置的<a class="text-link" href="zzz.html"><b>绝区零模组 0.5.174 或更新的兼容版本</b></a>。</p>
+<a class="text-link quickstart-more" href="#guide">查看配置与版本</a>
 </section>
 <section id="combat" data-entry="combat" class="entry">
 <h2>战斗天赋</h2>
 <div class="ability">
 <div>
-<h3>武痴狐狸</h3>
-<p>免疫<b>生物的负理智光环</b>。</p>
+<h3>巨兽熟练度</h3>
 <p>实际造成伤害并参与击败巨兽后，会记录该种巨兽；每次记录使对该种巨兽的伤害提高 <b>1%</b>，最多记录 5 次。记录满 5 次后，只要本场战斗造成过伤害，目标生命降至严格低于 1% 时可斩杀；无敌和阶段保护仍然生效。</p>
 </div>
 </div>
@@ -124,18 +125,7 @@
 <div>
 <h3>落霜与霜月</h3>
 <p>落霜最多储存 <b>6 点</b>。成功施放飞雪获得 2 点；触发霜灼·破获得 1 点（获取冷却 10 秒），符合条件的队伍触发紊乱也可获得 2 点。</p>
-<p>装备妖刀后按<b>霜月快捷键</b>立即释放，默认 <b>Z</b>，无需蓄力；释放不会强制转向或打断当前动作。落霜点悬停时会提示当前按键。</p>
-<div class="table-wrap">
-<table class="moon-tiers">
-<thead><tr><th>当前点数</th><th>消耗</th><th>命中</th><th>总伤害倍率</th><th>冰刺</th></tr></thead>
-<tbody>
-<tr><td>2～3 点</td><td>2 点</td><td>1 次</td><td>300%</td><td>1 波 · 3 簇</td></tr>
-<tr><td>4～5 点</td><td>4 点</td><td>3 次</td><td>600%</td><td>2 波 · 8 簇</td></tr>
-<tr><td>6 点</td><td>6 点</td><td>8 次</td><td>1000%</td><td>3 波 · 15 簇</td></tr>
-</tbody>
-</table>
-</div>
-<p>奇数点会保留 1 点；不足 2 点无法释放。技能在自身半径 8 世界单位内优先选择有效锁定目标，否则选择最近的合法敌人；没有目标时不消耗落霜。冰刺沿施放时的朝向向前扇形展开，由近及远。技能伤害按次数分摊至选中的同一目标；目标失效时剩余命中取消。</p>
+<p>落霜攒满 <b>6 点</b>后保留，等下一次妖刀普攻有效命中且主目标仍可攻击时自动消耗。霜月朝该目标展开三波冰刺，最多结算 8 次，总倍率 1000%。目标失效时取消余下命中。</p>
 </div>
 </div>
 <div class="ability">
@@ -146,6 +136,29 @@
 </div>
 </div>
 </section>
+<section id="skilltree" data-entry="character" class="entry manual-card">
+<h2>技能树</h2>
+<p>随世界内的生存经验获得洞察，最多 <b>12 点</b>。洞察、已选节点和武痴狐狸解锁资格随当前世界保存；新世界重新累积。</p>
+<ul>
+<li><b>刀术</b>提高普攻攻速。使用妖刀时三档分别为 10%／20%／30%，其他武器与徒手为 5%／10%／15%。</li>
+<li><b>修行</b>点亮即提高砍树、挖矿、采集和普通制作效率，三档分别为 10%／20%／30%。</li>
+<li><b>武痴狐狸</b>要求对任意一只四季巨兽实际造成伤害并参与击杀。点亮后免疫负理智光环，获得 5 点位面防御。</li>
+<li><b>暗影亲和</b>与<b>月亮亲和</b>互斥。点亮后受到所选阵营的伤害减少 10%，对敌对阵营造成的伤害增加 10%。</li>
+</ul>
+</section>
+<section id="skill-spells" data-entry="combat" class="entry manual-card">
+<h2>技能树术法</h2>
+<p>按 <b>Z</b> 切换施法轮盘。已点亮的技能树术法在内圈，已解锁的<a class="text-link" href="zzz.html#yunkui">云岿山术法</a>在外圈；只有一类可用时显示单圈。忙碌时轮盘无法打开。四种术法都使用各自的符纸抛掷动作，通常在第 53 帧结算。</p>
+<p>技能树术法每次成功施放消耗 <b>15 点理智</b>，创造模式免费。缩地成寸在开启地图选点或召出筋斗云时扣除理智。</p>
+<div class="table-wrap material-table"><table>
+<thead><tr><th scope="col">术法</th><th scope="col">效果</th><th scope="col">冷却</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/miyabi-spell-guard.png?v=20261205" alt="" loading="lazy">护身符</span></th><td>自己和 10 世界单位内的友方玩家各获得一次挡伤，持续 30 秒。</td><td>45 秒</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/miyabi-spell-skyfire.png?v=20261205" alt="" loading="lazy">天火符</span></th><td>八次错峰落火，对落点中心半径 5 内的可攻击敌人各结算一次基础 300 火伤。每次落火独立有 50% 概率留下地面砸痕。</td><td>60 秒</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/miyabi-spell-ice_seal.png?v=20261205" alt="" loading="lazy">万里冰封符</span></th><td>选中后左键点地，最多布下 7 个克劳斯冰法阵，持续 6 秒。范围内的生物减速、降温并冻结，火焰熄灭。</td><td>60 秒</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/miyabi-spell-landstep.png?v=20261205" alt="" loading="lazy">缩地成寸符</span></th><td>打开 30 秒地图选点窗口，可传送到陆地或船中心。启用神话书说时改为召唤筋斗云并升空。</td><td>—</td></tr>
+</tbody></table></div>
+</section>
 <section id="wuwei" data-entry="equipment" class="entry manual-card">
 <div class="item-heading">
 <div>
@@ -153,7 +166,7 @@
 <code>miyabi_wuwei</code>
 </div>
 <div class="item-icon">
-<img src="assets/blue-blade.png" alt="妖刀·无尾物品栏图标">
+<img src="assets/blue-blade.png?v=20261205" alt="妖刀·无尾物品栏图标">
 </div>
 </div>
 <div class="numbers">
@@ -171,12 +184,12 @@
 </div>
 </div>
 <ul id="wuwei-basic">
-<li>持刀时移动速度提高 <b>15%</b>；星见雅装备时，攻击速度额外提高 <b>30%</b>。</li>
+<li>持刀时移动速度提高 <b>15%</b>；点亮刀术后获得对应等级的普攻攻速加成。</li>
 <li>普攻每五刀循环：<b>前两刀造成单体物理伤害，后三刀造成范围冰伤</b>。</li>
 <li>后三刀攻击主目标周围<b>半径 2 世界单位</b>内的敌人，伤害不随距离衰减。各目标分别结算暴击、异常积蓄和暴击减冷却，主目标不会重复受击，友方、随从和墙体不受影响。</li>
 <li>对无法冻结的目标额外造成 <b>10 点伤害</b>，属性随当前刀段变化；同时穿戴霰落星殿时，妖刀附带 <b>10 点位面伤害</b>，独立结算。</li>
 </ul>
-<p><b>3 秒</b>内不使用妖刀普攻，重置普攻段数。</p>
+<p><b>3 秒</b>内不使用妖刀普攻，重置普攻段数。星见雅使用其他武器攻击时，伤害减半，攻击耐久消耗变为 3 倍；手持火腿棒时，新鲜度流失速度变为 3 倍。</p>
 <p><b>砍树：</b>妖刀每次砍伐的工作量与普通斧头相同，星见雅持刀砍树的频率为普通的 <b>1.4 倍</b>。砍树不影响五刀连段。</p>
 <p><b>收割：</b>持刀右键可像使用暗影收割者一样批量收割符合条件的植物，范围与掉落采用原版规则。</p>
 <p class="muted">冰伤享受冰伤加成与暴击，无视普通护甲和位面防御，但<b>受位面实体抵抗影响</b>；无敌、闪避、屏障与阶段保护仍然生效。前两刀不积蓄烈霜，后三刀与飞雪按异常掌控积蓄。</p>
@@ -186,7 +199,7 @@
 <h3 id="wuwei-skill">特殊技：飞雪</h3>
 <p><b>仅星见雅</b>装备妖刀后可瞄准有效地形发动，造成<b>双倍武器基础的冰伤（20）</b>，穿戴霰落星殿时，妖刀的位面伤害也翻倍（20）。无法冻结的目标另加 10 点冰伤。冷却 <b>3 秒</b>，实际冲刺期间无敌；每次成功施放获得 2 点落霜。</p>
 <p class="muted">其他角色仍可持刀普通使用，但不能发动飞雪。冷却恢复后可再次瞄准。</p>
-<small>默认无前摇，可选 15 帧（0.5 秒）或 30 帧（1 秒）。旧世界保存的前摇选择仍生效，可手动修改。</small>
+<small>飞雪立即发动，冲刺路径最多出现 3 颗装饰性冰刺。</small>
 </div>
 </div>
 <div class="recipe" id="wuwei-recipe">
@@ -220,12 +233,14 @@
 <code>miyabi_pack</code>
 </div>
 <div class="item-icon">
-<img src="assets/pack.png" alt="霰落星殿背包图标">
+<img src="assets/pack.png?v=20261205" alt="霰落星殿背包图标">
 </div>
 </div>
 <p>出生自带，不显示背部外观。有独立背部栏时穿在 BACK，否则使用身体栏；也可放入物品栏。</p>
 <h3>容量与保鲜</h3>
 <p>默认 <b>8 格</b>。把要用的背包放在地上，拿起霰落星殿后右键选择<b>“吞噬”</b>。吞噬坎普斯背包可扩至 <b>14 格</b>，吞噬保鲜背包可让底部 <b>4 格</b>保鲜。两种效果可叠加，每种只需吞噬一次；原背包内的物品会掉在地上。</p>
+<h3>吞噬护甲</h3>
+<p>可分别吞噬亮茄盔甲和虚空长袍，保留两件护甲的特殊效果。戴上对应的原版头盔即可触发套装效果；原版完整套装优先结算。</p>
 <h3>驱动盘加成</h3>
 <p>星见雅穿戴时按已装配的驱动盘即时计算。B／A／S 盘分别计 1／2／3 点，六个盘位合计最多 18 点。</p>
 <div class="table-wrap">
@@ -254,7 +269,7 @@
 <code>miyabi_hairclip</code>
 </div>
 <div class="item-icon">
-<img src="assets/hairclip.png" alt="星见雅的发卡图标">
+<img src="assets/hairclip.png?v=20261205" alt="星见雅的发卡图标">
 </div>
 </div>
 <div class="numbers">
@@ -265,14 +280,14 @@
 </div>
 <div>
 <b>×1.1</b>
-<span>最终输出</span>
+<span>妖刀最终伤害</span>
 </div>
 <div>
 <b>6</b>
 <span>照明半径</span>
 </div>
 </div>
-<p>有独立饰品栏时使用 NECK，否则使用 HEAD。任意佩戴者的普通与特殊 / 位面输出均获得 ×1.1 增幅，仍经过目标防御。无耐久。</p>
+<p>有独立饰品栏时使用 NECK，否则使用 HEAD。佩戴者使用妖刀·无尾攻击时，普通及附加伤害获得 10% 最终伤害加成。发卡无耐久。</p>
 <p>穿戴时持续照明，照明范围为启迪之冠的 1.5 倍；卸下或死亡后停止照明，物品栏及落地状态不发光。</p>
 <div class="recipe">
 <span>制作配方</span>
@@ -293,40 +308,6 @@
 <small>科学机器 · 星见雅专属制作 · 冒险家物品分类</small>
 </div>
 </section>
-<section id="dawn-hat" data-entry="equipment" class="entry manual-card">
-<div class="item-heading">
-<div>
-<h2>晓·渔夫帽</h2>
-<code>miyabi_dawn_hat</code>
-</div>
-<div class="item-icon">
-<img src="assets/dawn-hat.png" alt="晓·渔夫帽物品栏图标" loading="lazy">
-</div>
-</div>
-<p>头部装备，<b>仅星见雅可穿戴</b>，无耐久。<b>春夏隔热 240，秋冬保暖 120</b>，随季节切换；开启“隐藏帽子”时仍显示。</p>
-<h3>眼球伞升级</h3>
-<p>拿起一把<b>眼球伞</b>对帽子执行<b>“升级”</b>，消耗眼球伞，永久获得 <b>100% 防雨</b>。</p>
-<p class="muted">星见雅佩戴时保留狐耳。没有独立 NECK 栏时，戴帽会打开帽子上方的单格，<b>只接受星见雅的发卡</b>；放入后随戴帽生效，理智恢复只计算一次。摘帽或死亡后停止发卡效果。
-</p>
-<p>有独立 NECK 栏时，发卡直接穿在饰品栏，帽内格关闭。旧存档帽内的发卡会退回物品栏，装不下则落地。</p>
-<div class="recipe">
-<span>每件制作配方</span>
-<b>
-<span class="material-label">
-<img class="material-thumb" src="assets/material-silk.png" alt="蛛丝" width="32" height="32" loading="lazy">蛛丝 ×4</span>
-</b>
-<i>+</i>
-<b>
-<span class="material-label">
-<img class="material-thumb" src="assets/material-rope.png" alt="绳子" width="32" height="32" loading="lazy">绳子 ×1</span>
-</b>
-<i>+</i>
-<b>
-<span class="material-label">牛毛 ×4</span>
-</b>
-<small>科学机器 · 星见雅专属制作 · 冒险家物品分类</small>
-</div>
-</section>
 <section id="dawn-scarf" data-entry="equipment" class="entry manual-card">
 <div class="item-heading">
 <div>
@@ -334,10 +315,10 @@
 <code>miyabi_dawn_scarf</code>
 </div>
 <div class="item-icon">
-<img src="assets/dawn-scarf.png" alt="晓·围巾物品栏图标" loading="lazy">
+<img src="assets/dawn-scarf.png?v=20261205" alt="晓·围巾物品栏图标" loading="lazy">
 </div>
 </div>
-<p>身体装备，<b>仅星见雅可穿戴</b>，无耐久，<b>全年保暖 120</b>；秋冬与帽子叠加可达 240。开启“隐藏护甲”时仍显示。</p>
+<p>身体装备，<b>仅星见雅可穿戴</b>，无耐久，<b>全年保暖 240</b>。开启“隐藏护甲”时仍显示。</p>
 <p class="muted">围巾固定使用身体栏。霰落星殿没有独立 BACK 栏时也使用身体栏，两者不能同时穿戴。</p>
 <div class="note"><span>共用身体栏时，换上围巾会卸下背包，背包提供的基础攻击、位面伤害、暴击率和护盾也会停止；有独立背部栏时不受此冲突影响。</span>
 </div>
@@ -367,7 +348,7 @@
 <p class="intro">随身收纳的四格挎包。</p>
 </div>
 <div class="item-icon">
-<img src="assets/dawn-bag.png" alt="晓·挎包图标" loading="lazy">
+<img src="assets/dawn-bag.png?v=20261205" alt="晓·挎包图标" loading="lazy">
 </div>
 </div>
 <div class="numbers">
@@ -412,7 +393,7 @@
 <h2>小无尾</h2>
 <code>miyabi_xiaowuwei</code>
 <p class="intro">陪伴星见雅的漂浮伙伴。</p>
-<p>星见雅自动拥有，四套衣装共用，旧存档重进也会出现。停下时舒缓浮动，跟随时节奏加快，约每 3–6 秒自然眨眼。</p>
+<p>星见雅自动拥有，三套衣装共用，旧存档重进也会出现。停下时舒缓浮动，跟随时节奏加快，约每 3–6 秒自然眨眼。</p>
 <p>跟随角色侧方 <b>2.4 世界单位</b>；距离过远时回到身边。死亡或变为灵魂时消失，复活后返回。</p>
 <p class="muted">仅作跟随展示，没有战斗、生命或储物功能。</p>
 </div>
@@ -422,56 +403,56 @@
 </figure>
 </div>
 </section>
+<section id="honeydew" data-entry="character" class="entry manual-card">
+<div class="item-heading">
+<div><h2>种植与制书</h2><p class="intro">蜜瓜与原版图书</p></div>
+<div class="item-icon"><img src="assets/miyabi-honeydew.png?v=20261205" alt="蜜瓜物品栏图标" loading="lazy"></div>
+</div>
+<p>种植普通种子时有机会长出蜜瓜。蜜瓜适宜春夏，按原版作物压力规则巨大化；巨大蜜瓜可搬运、称重或锤拆。用妖刀等刀具把完整蜜瓜切成 4 片，切片继承原瓜的新鲜度。</p>
+<p>星见雅可建造原版书架、制作及阅读原版 17 种图书，并享有薇克巴顿的一级科学加成。制书遵循各配方的材料和科技要求。</p>
+</section>
 <section id="wardrobe" data-entry="character" class="entry">
 <h2>衣装与灵魂</h2>
-<p class="intro">选人和衣柜均可切换四套衣装。默认是「对空六课-新1」，另外可选「对空六课-旧1」「银庭花信」和「晓」。四套共享角色能力、出生物品和专属灵魂。</p>
-<p>新1重新绘制了头脸和发型，正侧待机眨眼与嘴线已重新配准，跑步、吃喝、舞蹈和多种表情也调整了肩袖衔接。选人和衣柜的正面整理、招手与坐姿已按衣装校准；长发在抬手时位于手臂后方。</p>
+<p class="intro">选人和衣柜均可切换三套衣装。默认造型为「对空六课-旧1」，另有「银庭花信」和「晓」。</p>
 <div class="wardrobe">
 <div class="wardrobe-art">
-<img id="skin-art" src="assets/wardrobe-none.png" alt="对空六课-新1衣柜图标">
+<img id="skin-art" src="assets/wardrobe-legacy.png?v=20261205" alt="对空六课-旧1衣柜图标">
 <span>游戏衣柜图标</span>
 </div>
 <div class="wardrobe-info">
 <div class="skin-tabs" role="tablist" aria-label="选择衣装">
-<button id="skin-default" role="tab" aria-selected="true" data-skin="default"><span>对空六课-新1</span></button>
-<button id="skin-legacy" role="tab" aria-selected="false" data-skin="legacy" tabindex="-1"><span>对空六课-旧1</span></button>
+<button id="skin-default" role="tab" aria-selected="true" data-skin="default"><span>对空六课-旧1</span></button>
 <button id="skin-alt" role="tab" aria-selected="false" data-skin="alt" tabindex="-1"><span>银庭花信</span></button>
 <button id="skin-dawn" role="tab" aria-selected="false" data-skin="dawn" tabindex="-1"><span>晓</span></button>
 </div>
-<h3 id="skin-name">对空六课-新1</h3>
-<p id="skin-desc">默认深色制服，采用新版狐耳、头脸、长发和表情。</p>
+<h3 id="skin-name">对空六课-旧1</h3>
+<p id="skin-desc">默认深色制服，搭配狐耳、长发和深色短靴。</p>
 <div class="ghost-line">
-<img src="assets/ghost.png" alt="星见雅专属灵魂头像">
-<p>
-<b>专属灵魂</b>
-<br>四套衣装共用，复活后恢复所选衣装。角色资料页会随当前衣装切换肖像。</p>
+<img src="assets/ghost.png?v=20261205" alt="星见雅专属灵魂头像">
+<p><b>专属灵魂</b><br>三套衣装共用。复活后恢复所选衣装，角色资料页随衣装切换肖像。</p>
 </div>
 </div>
 </div>
+<figure class="wardrobe-preview">
+<img src="assets/wardrobe-stance.webp?v=20261205" alt="对空六课-旧1、银庭花信和晓的站姿与腿靴" loading="lazy">
+<figcaption>三套衣装的站姿。普通跳跃、落地与背负重物时使用对应衣装的专用腿靴。</figcaption>
+</figure>
 </section>
 <section id="guide" data-entry="character" class="entry">
 <h2>配置与版本</h2>
 <div class="config-note">
 <h3>模组配置</h3>
 <ul>
-<li><b>霜月快捷键：</b>默认 Z，可改为字母键、F1～F12 或关闭；聊天、菜单和暂停时不触发。</li>
-<li><b>隐藏帽子：</b>默认开启，隐藏普通帽子并保留完整头发；晓·渔夫帽仍显示。</li>
-<li><b>隐藏护甲：</b>默认开启，独立控制护甲、护符与背包外观；晓·围巾仍显示。两项均适用于全部衣装，不影响手持工具与装备属性。</li>
-<li><b>飞雪前摇：</b>默认无前摇，可选 15 或 30 帧。</li>
-<li><b>专属跑步动作：</b>默认关闭，可按需开启。</li>
-<li><b>调试日志：</b>默认关闭；可按需记录技能、HUD 或性能信息，修改后重新进入世界。开启后持续记录至退出世界或手动停止。</li>
+<li><b>施法轮盘快捷键</b>默认 Z，可改为其他键或关闭。</li>
+<li><b>隐藏帽子</b>默认关闭。开启后隐藏普通帽子并显示完整头发。</li>
+<li><b>隐藏护甲</b>默认开启，控制护甲、护符与背包的外观。晓·围巾和背负的可疑大理石仍可见。</li>
 </ul>
 </div>
-<details>
-<summary>近期玩法更新</summary>
-<ul>
-<li>星见雅新增修行体质；霜月现在沿施放朝向展开一到三波冰刺，仍由单个索敌目标承受技能伤害。</li>
-<li>无尾默认无限耐久，可砍树和批量收割；霰落星殿改为吞噬背包扩容、按驱动盘提供战斗加成。</li>
-<li>选人和衣柜提供四套衣装。新1的待机表情、选人小卡及常用动作均有调整。</li>
-<li>公共模组新增天光、月相与启智符箓。<a class="text-link" href="zzz.html#yunkui">查看符箓用法</a>。</li>
-</ul>
+<details id="dawn-hat">
+<summary>旧档的晓·渔夫帽</summary>
+<p>晓·渔夫帽已退役。载入旧档后，帽内的发卡会返还给玩家。</p>
 </details>
-<p class="muted">依据本地星见雅 <b>0.4.224</b> 与绝区零 <b>0.5.139</b> 源码核对，更新于 2026 年 12 月 3 日。游戏内效果仍待实机复核。</p>
+<p class="muted">内容对应星见雅 <b>0.4.389</b> 与绝区零 <b>0.5.174</b>，核对于 2026 年 12 月 5 日。</p>
 <div class="community">
 <div>
 <h3>模组反馈</h3>
@@ -500,7 +481,7 @@
 </dialog>
 <div id="toast" role="status" aria-live="polite">
 </div>
-<script src="app.js?v=docs-1">
+<script src="app.js?v=20261205">
 </script>
 </body>
 </html>

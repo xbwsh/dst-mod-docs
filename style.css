@@ -243,3 +243,7 @@ footer {
 @media (max-width: 480px) {
   .mod-list img { width: 72px; height: 72px; flex-basis: 72px; }
 }
+
+.wardrobe-preview { margin: 1.5rem 0 0; }
+.wardrobe-preview img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.wardrobe-preview figcaption { margin-top: .5rem; }

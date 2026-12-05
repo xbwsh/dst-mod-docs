@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="绝区零模组介绍：驱动盘、音像店、芯片和空洞木箱。">
 <title>绝区零模组 · 饥荒模组文档</title>
-<link rel="stylesheet" href="style.css?v=docs-1">
+<link rel="stylesheet" href="style.css?v=20261205">
 </head>
 <body>
 <script>try{document.body.classList.toggle('dark',localStorage.getItem('miyabi-theme')==='dark')}catch{}</script>
@@ -34,7 +34,7 @@
 <a href="#damage-meter" data-tag="system">伤害统计</a>
 <a href="#drive" data-tag="system">驱动盘</a>
 <a href="#materials" data-tag="materials">旧档迁移</a>
-<a href="#yunkui" data-tag="system">云岿山符箓</a>
+<a href="#yunkui" data-tag="system">云岿山术法</a>
 <a href="#record-shop" data-tag="buildings">音像店</a>
 <a href="#chips" data-tag="materials">冰结芯片</a>
 <a href="#crate" data-tag="buildings">空洞木箱</a>
@@ -109,15 +109,15 @@
 <h2>属性与变种</h2>
 <p>角色可以登记物理、火、风、冰、以太和电六种基础属性，以及三种变种属性。变种继承对应基础属性的伤害加成和抗性；角色实际能使用哪些属性取决于其技能与登记。</p>
 <ul class="attribute-grid" aria-label="属性列表">
-<li><img src="assets/attribute-physical.png" alt="" width="48" height="48" loading="lazy"><span><b>物理</b><small>基础属性</small></span></li>
-<li><img src="assets/attribute-fire.png" alt="" width="48" height="48" loading="lazy"><span><b>火</b><small>基础属性</small></span></li>
-<li><img src="assets/attribute-wind.png" alt="" width="48" height="48" loading="lazy"><span><b>风</b><small>基础属性</small></span></li>
-<li><img src="assets/attribute-ice.png" alt="" width="48" height="48" loading="lazy"><span><b>冰</b><small>基础属性</small></span></li>
-<li><img src="assets/attribute-ether.png" alt="" width="48" height="48" loading="lazy"><span><b>以太</b><small>基础属性</small></span></li>
-<li><img src="assets/attribute-electric.png" alt="" width="48" height="48" loading="lazy"><span><b>电</b><small>基础属性</small></span></li>
-<li><img src="assets/attribute-ink.png" alt="" width="48" height="48" loading="lazy"><span><b>玄墨</b><small>以太变种</small></span></li>
-<li><img src="assets/attribute-frost.png" alt="" width="48" height="48" loading="lazy"><span><b>烈霜</b><small>冰变种</small></span></li>
-<li><img src="assets/attribute-edge.png" alt="" width="48" height="48" loading="lazy"><span><b>凛刃</b><small>物理变种</small></span></li>
+<li><img src="assets/attribute-physical.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>物理</b><small>基础属性</small></span></li>
+<li><img src="assets/attribute-fire.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>火</b><small>基础属性</small></span></li>
+<li><img src="assets/attribute-wind.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>风</b><small>基础属性</small></span></li>
+<li><img src="assets/attribute-ice.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>冰</b><small>基础属性</small></span></li>
+<li><img src="assets/attribute-ether.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>以太</b><small>基础属性</small></span></li>
+<li><img src="assets/attribute-electric.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>电</b><small>基础属性</small></span></li>
+<li><img src="assets/attribute-ink.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>玄墨</b><small>以太变种</small></span></li>
+<li><img src="assets/attribute-frost.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>烈霜</b><small>冰变种</small></span></li>
+<li><img src="assets/attribute-edge.png?v=20261205" alt="" width="48" height="48" loading="lazy"><span><b>凛刃</b><small>物理变种</small></span></li>
 </ul>
 <p>六种基础属性的驱动盘伤害加成都已生效。物理伤害遵守普通护甲规则；火、风、冰、以太和电伤害无视普通护甲和位面防御，但仍受相应抗性、位面实体抵抗及目标保护影响。独立位面伤害单独结算。</p>
 <h3 id="creature-resistances">生物抗性与弱点</h3>
@@ -187,7 +187,6 @@
 <p><b>伤害统计默认关闭</b>。在绝区零模组配置中开启“伤害统计”，重新进入世界后生效；关闭时不显示面板，也不采集或同步统计。</p>
 <p>开启后，角色信息按钮左侧显示本次连接的伤害占比，默认收起，按<b>普攻、技能、异常</b>以及有数据时的其他伤害分类。点击<b>“展开详情”</b>可查看各类伤害量、总占比及具体来源；星见雅的飞雪和霜月分别列出。</p>
 <p>统计依据目标<b>实际扣除的生命值</b>，计算护甲、抗性、免疫及过量伤害后的结果。点击“清零”或退出服务器后重新累计；每名玩家只查看自己的统计。</p>
-<p class="muted">两模组的调试日志均默认关闭，可在各自的模组配置中按需开启；修改后重新进入世界。开启后无自动时限和条数上限，退出世界或手动停止后结束。</p>
 </section>
 <section id="drive" data-entry="system" class="entry">
 <div class="item-heading">
@@ -196,7 +195,7 @@
 <p class="intro">三套驱动盘，共用六个盘位与基础词条。</p>
 </div>
 <div class="item-icon">
-<img src="assets/drive-disc.png" alt="折枝剑歌驱动盘图标" loading="lazy">
+<img src="assets/drive-disc.png?v=20261205" alt="折枝剑歌驱动盘图标" loading="lazy">
 </div>
 </div>
 <nav class="section-nav" aria-label="驱动盘章节导航">
@@ -211,7 +210,7 @@
 <div class="set-grid" id="drive-sets">
 <article class="set-card">
 <header class="set-card-heading">
-<img src="assets/drive-disc.png" alt="">
+<img src="assets/drive-disc.png?v=20261205" alt="">
 <h3>折枝剑歌</h3>
 </header>
 <dl>
@@ -229,7 +228,7 @@
 </article>
 <article class="set-card">
 <header class="set-card-heading">
-<img src="assets/thorn-rose.png" alt="">
+<img src="assets/thorn-rose.png?v=20261205" alt="">
 <h3>荆棘玫瑰</h3>
 </header>
 <dl>
@@ -247,7 +246,7 @@
 </article>
 <article class="set-card">
 <header class="set-card-heading">
-<img src="assets/woodpecker.png" alt="">
+<img src="assets/woodpecker.png?v=20261205" alt="">
 <h3>啄木鸟电音</h3>
 </header>
 <dl>
@@ -378,12 +377,12 @@
 <span>材料兑换</span>
 <b>
 <span class="material-label">
-<img class="material-thumb" src="assets/tuning-calibrator.png" alt="调律校音器">调律校音器 ×2</span>
+<img class="material-thumb" src="assets/tuning-calibrator.png?v=20261205" alt="调律校音器">调律校音器 ×2</span>
 </b>
 <i>⇄</i>
 <b>
 <span class="material-label">
-<img class="material-thumb" src="assets/resonance-core.png" alt="谐振核心仪">谐振核心仪 ×1</span>
+<img class="material-thumb" src="assets/resonance-core.png?v=20261205" alt="谐振核心仪">谐振核心仪 ×1</span>
 </b>
 <small>绝区零分类 · 无额外材料</small>
 </div>
@@ -429,20 +428,23 @@
 </details>
 </section>
 <section id="yunkui" data-entry="system" class="entry manual-card">
-<h2>云岿山符箓</h2>
-<p>在科学机器解锁「云岿山术法」后，每张符箓用 <b>2 张莎草纸</b>制作。携带符箓时在物品栏右键选择<b>“施符”</b>。每次成功施放消耗 <b>15 点理智</b>，符箓可重复使用。骑乘、变身或成为灵魂时无法施放。</p>
-<div class="table-wrap material-table">
-<table>
-<thead><tr><th scope="col">符箓</th><th scope="col">效果</th></tr></thead>
+<h2>云岿山术法</h2>
+<p>在制作栏的<b>云岿山术法</b>分类直接施法。每种术法首次成功施放需要备齐供品并消耗 <b>15 点理智</b>，随后解锁随角色存档，成功施放只扣理智。施法打断或失败时保留供品和理智。创造模式免供品与理智，并保留原有生存解锁记录。</p>
+<p>星见雅可按 <b>Z</b> 从<a class="text-link" href="miyabi.html#skill-spells">轮盘</a>选择已解锁的云岿山术法。每种术法使用专属抛掷符纸，在抛符动作的第 53 帧结算。</p>
+<div class="table-wrap material-table"><table>
+<thead><tr><th scope="col">术法</th><th scope="col">效果</th><th scope="col">首次施放供品</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/weather-talisman.png" alt="">晴雨符箓</span></th><td>切换所在世界层的降水。晴天催雨，正在降雨、下雪或降酸雨时停止降水。地表与洞穴分别生效，具体降水由原版天气系统决定。</td></tr>
-<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/growth-talisman.png" alt="">催生符箓</span></th><td>推进半径 15 世界单位内符合条件的植物生长。分阶段植物推进一阶段。附近没有可催生目标时不扣理智。</td></tr>
-<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/skylight-talisman.png" alt="">天光符箓</span></th><td>在施放点召唤持续 2 天的天光，照亮附近并让农作物在夜间继续生长。</td></tr>
-<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/moonphase-talisman.png" alt="">月相符箓</span></th><td>仅可在主地表施放。满月切为新月，其他月相切为满月。</td></tr>
-<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/knowledge-talisman.png" alt="">启智符箓</span></th><td>使施法者及同分片 16 世界单位内的活体玩家获得 60 秒制作权限，可使用炼金引擎、智囊团和灵子分解器解锁的配方。仍须满足材料及角色条件。符箓本身不永久解锁配方，已付材料的预制物可在效果结束后摆放。</td></tr>
-</tbody>
-</table>
-</div>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/weather-talisman.png?v=20261205" alt="" loading="lazy">唤雨放晴</span></th><td>切换当前分片的降水，晴天催雨，正在下雨、下雪或下酸雨时停止降水。</td><td>雨衣 ×2、雨伞 ×2、暖石 ×2、实用求雨仪式 ×1</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/growth-talisman.png?v=20261205" alt="" loading="lazy">一梦催春</span></th><td>催熟附近农作物与蘑菇，促进草、树枝苗、芦苇和树木生长，并催眠附近生物 20 秒。</td><td>便便桶 ×1、堆肥 ×10、种子 ×30、浆果 ×30、园艺学扩展版 ×1、睡前故事 ×1、应用造林学 ×1</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/skylight-talisman.png?v=20261205" alt="" loading="lazy">引日入夜</span></th><td>在施法处召来持续 2 天的天光，照明并让附近作物在夜间继续生长。</td><td>黄宝石 ×3、永恒之光复兴 ×1、月亮碎片 ×30</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/moonphase-talisman.png?v=20261205" alt="" loading="lazy">拨云见月</span></th><td>在主地表将满月切换为新月，其余月相切换为满月。</td><td>蝴蝶翅膀 ×20、月蛾翅膀 ×20、月之魔典 ×1</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/lightning-talisman.png?v=20261205" alt="" loading="lazy">雷电招来</span></th><td>在地表以施法者为中心，于 3 至 15 世界单位内召来 6 道落雷。</td><td>伏特羊角 ×4、火药 ×20、红宝石 ×4</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/purify-talisman.png?v=20261205" alt="" loading="lazy">清心咒</span></th><td>灭除半径 15 内的明火与闷烧，将附近活体体温调至 35°C，并在 10 秒内为施法者恢复共 15 点理智。</td><td>冰 ×30、寒冰护符 ×4、水球 ×10、仙人掌花 ×10</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/birds-talisman.png?v=20261205" alt="" loading="lazy">百鸟来朝</span></th><td>在地表召来最多 8 只鸟，半径 15 内由术法召唤的鸟总计最多 20 只。</td><td>鸡蛋 ×20、种子 ×20、黑／红／蓝／黄羽毛各 ×5、世界鸟类大全 ×1</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/fish-talisman.png?v=20261205" alt="" loading="lazy">鱼跃潮生</span></th><td>在附近海域尝试召来最多 3 群海鱼，鱼种取决于海域与季节。</td><td>花朵金枪鱼、炽热太阳鱼、落叶比目鱼、冰鲷鱼各 ×1、种子 ×20、垂钓者生存指南 ×1</td></tr>
+<tr><th scope="row"><span class="material-label"><img class="material-thumb" src="assets/knowledge-talisman.png?v=20261205" alt="" loading="lazy">一念通晓</span></th><td>为自身和同分片 16 世界单位内的活体玩家开放 60 秒炼金引擎、智囊团与灵子分解器配方权限。材料与角色条件依旧生效，已预制的物品可在效果结束后摆放。</td><td>万物百科 ×1、猫帽 ×1、羽毛帽 ×1、灌木丛帽 ×1</td></tr>
+</tbody></table></div>
+<p class="muted">旧档中的实体符箓每张返还 2 张莎草纸。</p>
 </section>
 <section id="record-shop" data-entry="buildings" class="entry manual-card">
 <div class="item-heading">
@@ -452,7 +454,7 @@
 <p class="intro">制作母盘和驱动盘。</p>
 </div>
 <div class="item-icon">
-<img src="assets/recordshop-v270.png" alt="音像店图标" loading="lazy">
+<img src="assets/recordshop-v270.png?v=20261205" alt="音像店图标" loading="lazy">
 </div>
 </div>
 <p>使用<b>炼金引擎</b>解锁。距音像店 4 世界单位内，左键打开制作栏，右键拆解驱动盘。</p>
@@ -554,7 +556,7 @@
 <p class="intro">收纳附近的物品。</p>
 </div>
 <div class="item-icon">
-<img src="assets/crate-v204.png" alt="空洞木箱图标" loading="lazy">
+<img src="assets/crate-v204.png?v=20261205" alt="空洞木箱图标" loading="lazy">
 </div>
 </div>
 <div class="numbers">
@@ -594,7 +596,7 @@
 <p class="intro">在同一世界层的信标之间传送。</p>
 </div>
 <div class="item-icon">
-<img src="assets/beacon.png" alt="信标图标" loading="lazy">
+<img src="assets/beacon.png?v=20261205" alt="信标图标" loading="lazy">
 </div>
 </div>
 <div class="numbers">
@@ -657,7 +659,7 @@
 </span>
 <a class="return-top" href="#core">↑ 返回顶部</a>
 </footer>
-<p class="muted">内容依据绝区零模组 <b>0.5.139</b> 源码核对，更新于 2026 年 12 月 3 日。游戏内效果仍待实机复核。</p>
+<p class="muted">内容对应绝区零模组 <b>0.5.174</b>，核对于 2026 年 12 月 5 日。</p>
 <div class="rights-note">《绝区零》相关内容版权归米哈游所有，本项目为非官方同人模组。</div>
 </main>
 </div>
@@ -669,7 +671,7 @@
 </dialog>
 <div id="toast" role="status" aria-live="polite">
 </div>
-<script src="app.js?v=docs-1">
+<script src="app.js?v=20261205">
 </script>
 </body>
 </html>

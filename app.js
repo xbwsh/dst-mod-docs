@@ -139,24 +139,19 @@ updateActiveSection();
 
 const skins = {
   default: {
-    name: '对空六课-新1',
-    image: 'assets/wardrobe-none.png',
-    description: '默认深色制服，采用新版狐耳、头脸、长发和表情。'
-  },
-  legacy: {
     name: '对空六课-旧1',
-    image: 'assets/wardrobe-legacy.png',
-    description: '旧版深色制服，使用原有的头脸和长发造型。'
+    image: 'assets/wardrobe-legacy.png?v=20261205',
+    description: '默认深色制服，搭配狐耳、长发和深色短靴。'
   },
   alt: {
     name: '银庭花信',
-    image: 'assets/wardrobe-alt.png',
+    image: 'assets/wardrobe-alt.png?v=20261205',
     description: '花饰、辫子与后丝带，搭配银庭衣装、米白短袜与高跟鞋饰。'
   },
   dawn: {
     name: '晓',
-    image: 'assets/wardrobe-dawn.png',
-    description: '浅色衣装、白裤袜与小白鞋，渔夫帽和围巾需作为独立装备穿戴。'
+    image: 'assets/wardrobe-dawn.png?v=20261205',
+    description: '浅色衣装、白裤袜与小白鞋，可另外装备晓·围巾。'
   }
 };
 
